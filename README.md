@@ -4,12 +4,12 @@
 
 ![Blush palette](assets/palette.png)
 
-Pop!_OS 24.04 on COSMIC in sand, espresso and rose: desktop, terminal,
+Pop!_OS 26.04 on COSMIC in sand, espresso and rose: desktop, terminal,
 shell, Firefox, Brave, cursor, wallpapers. A light rice in desert pinks;
 crimson is kept for what is wrong. The light half of a pair;
 the dark half is [cosmic-blushnight-theme](https://github.com/atraxsrc/cosmic-blushnight-theme).
 
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-24.04_LTS-9e4f5b?style=for-the-badge&logo=popos&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-26.04_LTS-9e4f5b?style=for-the-badge&logo=popos&logoColor=white)
 ![COSMIC](https://img.shields.io/badge/COSMIC-1.0.0-76634c?style=for-the-badge)
 ![Blush](https://img.shields.io/badge/Theme-Blush-f5e6d3?style=for-the-badge&labelColor=9e4f5b)
 ![Firefox](https://img.shields.io/badge/Firefox-Blush-9e4f5b?style=for-the-badge&logo=firefox-browser&logoColor=white)
@@ -857,7 +857,7 @@ puts the Pop cursor back.
 
 | Tool | What it does |
 |------|-------------|
-| [Pop!_OS 24.04](https://pop.system76.com/) | Base OS by System76 |
+| [Pop!_OS 26.04](https://pop.system76.com/) | Base OS by System76 |
 | [COSMIC DE](https://system76.com/cosmic) | Desktop environment |
 | [oh-my-zsh](https://ohmyz.sh/) | zsh framework + plugins |
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` with icons and colours |
